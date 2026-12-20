@@ -1,0 +1,15 @@
+diff --git a/index.js b/index.js
+index 423b9d6bce4dddc076b7a5f21c6076f9a07b577d..bd455c8e51acb2eefa61453f494c64090bba875e 100644
+--- a/index.js
++++ b/index.js
+@@ -1,6 +1,9 @@
+ 'use strict';
+ const strictUriEncode = require('strict-uri-encode');
+-const decodeComponent = require('decode-uri-component');
++let decodeComponent = require('decode-uri-component');
++if (typeof decodeComponent !== 'function' && decodeComponent && typeof decodeComponent.default === 'function') {
++	decodeComponent = decodeComponent.default;
++}
+ const splitOnFirst = require('split-on-first');
+ const filterObject = require('filter-obj');
+ 
