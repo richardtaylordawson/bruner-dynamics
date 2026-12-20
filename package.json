@@ -63,7 +63,16 @@
     "minimatch@npm:^3.1.2": "patch:minimatch@npm%3A3.1.5#~/.yarn/patches/minimatch-npm-3.1.5-86958baf50.patch",
     "minimatch@npm:^3.1.1": "patch:minimatch@npm%3A3.1.5#~/.yarn/patches/minimatch-npm-3.1.5-86958baf50.patch",
     "minimatch@npm:^3.0.5": "patch:minimatch@npm%3A3.1.5#~/.yarn/patches/minimatch-npm-3.1.5-86958baf50.patch",
-    "minimatch@npm:^3.0.4": "patch:minimatch@npm%3A3.1.5#~/.yarn/patches/minimatch-npm-3.1.5-86958baf50.patch"
+    "minimatch@npm:^3.0.4": "patch:minimatch@npm%3A3.1.5#~/.yarn/patches/minimatch-npm-3.1.5-86958baf50.patch",
+    "query-string@npm:^6.14.1": "patch:query-string@npm%3A6.14.1#~/.yarn/patches/query-string-npm-6.14.1-dad16e37e6.patch",
+    "decode-uri-component@npm:^0.2.0": "npm:0.5.1",
+    "css-what@npm:^6.0.1": "npm:8.1.0",
+    "renderkid@npm:^2.0.4": "npm:3.0.0",
+    "webpack-dev-middleware@npm:^5.3.4": "npm:7.4.6",
+    "@graphql-tools/utils@npm:^8.8.0": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.0.0": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.1.1": "npm:13.2.3",
+    "@graphql-tools/utils@npm:^9.2.1": "npm:13.2.3"
   },
   "scripts": {
     "build": "GATSBY_FEEDBACK_DISABLED=1 gatsby build",
