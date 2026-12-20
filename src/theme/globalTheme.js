@@ -10,10 +10,16 @@ export const GlobalTheme = () => (
       @import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro");
 
       html {
+        scroll-behavior: smooth;
         font-family: "Source Sans Pro", sans-serif;
         -ms-text-size-adjust: 100%;
         -webkit-text-size-adjust: 100%;
         color: ${Colors.black};
+      }
+
+      /* Offset in-page anchors so the fixed 60px nav doesn't cover them */
+      .anchor-section {
+        scroll-margin-top: 60px;
       }
 
       body {

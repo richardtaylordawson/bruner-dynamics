@@ -26,46 +26,51 @@ const IndexPage = () => (
       keywords={[`bruner`, `internet`, `high-speed`]}
     />
     <Hero />
-    <Section>
-      <h2 className="text-black">Brüner’s Best Plans:</h2>
-      <Columns collapseMargin={true}>
-        <PackageCard />
-        <PackageCard />
-        <PackageCard />
-        <PackageCard />
-      </Columns>
-      <div className="content-sm center-block mt-md">
-        <p className="legal">
-          *Does not include The Patriot (2000) for obvious reasons. Independence
-          Day and Red Dawn count, but not the re-makes. Each viewing of either
-          Rocky IV, Iron Eagle, or Top Gun will result in a $5 credit to your
-          account which will be applied to your subsequent bill.
-        </p>
-        <p className="legal">
-          **Ralph can’t come on Tuesday nights. Bowling league.
-        </p>
-        <p className="legal">
-          †Badminton match must be within a 45 mile radius of Ogden, UT.
-        </p>
-      </div>
-    </Section>
-    <Section color="grey">
-      <Columns>
-        <Image imgName="devices" className="side-by-side" />
-        <div>
-          <h3 className="text-black">
-            We’re Here to Brand Everything, Everywhere, Anytime
-          </h3>
-          <p>
-            Flat screen tv? Wireless device? Tablet? Laptop? We can put our
-            brand image on all of them. We can do it whenever we want, but
-            mostly you’ll see our logo on your screen when you’re experiencing
-            technical difficulties. This way, you will associate our brand with
-            some of your most emotional moments.
+    <div id="plans" className="anchor-section">
+      <Section>
+        <h2 className="text-black">Brüner’s Best Plans:</h2>
+        <Columns collapseMargin={true}>
+          <PackageCard />
+          <PackageCard />
+          <PackageCard />
+          <PackageCard />
+        </Columns>
+        <div className="content-sm center-block mt-md">
+          <p className="legal">
+            *Does not include The Patriot (2000) for obvious reasons.
+            Independence Day and Red Dawn count, but not the re-makes. Each
+            viewing of either Rocky IV, Iron Eagle, or Top Gun will result in a
+            $5 credit to your account which will be applied to your subsequent
+            bill.
+          </p>
+          <p className="legal">
+            **Ralph can’t come on Tuesday nights. Bowling league.
+          </p>
+          <p className="legal">
+            †Badminton match must be within a 45 mile radius of Ogden, UT.
           </p>
         </div>
-      </Columns>
-    </Section>
+      </Section>
+    </div>
+    <div id="speeds" className="anchor-section">
+      <Section color="grey">
+        <Columns>
+          <Image imgName="devices" className="side-by-side" />
+          <div>
+            <h3 className="text-black">
+              We’re Here to Brand Everything, Everywhere, Anytime
+            </h3>
+            <p>
+              Flat screen tv? Wireless device? Tablet? Laptop? We can put our
+              brand image on all of them. We can do it whenever we want, but
+              mostly you’ll see our logo on your screen when you’re experiencing
+              technical difficulties. This way, you will associate our brand
+              with some of your most emotional moments.
+            </p>
+          </div>
+        </Columns>
+      </Section>
+    </div>
     <Section>
       <h2 className="text-black">It Is Possible to Pay Us More Money</h2>
       <Columns>
@@ -109,68 +114,73 @@ const IndexPage = () => (
       </div>
       <h3 className="text-center d-none-lg-up">Call 1.888.888.8888</h3>
     </Section>
-    <Section>
-      <Columns>
-        <Image imgName="satellite" className="side-by-side" />
-        <div>
-          <h2 className="text-black">What is a Brüner?</h2>
-          <p>
-            You might as well ask what salt tastes like or how water feels.
-            Until you’ve interacted with a Brüner first hand, you can only
-            imagine how great you’ll feel. A warm handshake, a compliment, a
-            rubix cube coaching session, or just a chat about your weekend will
-            leave you feeling better about your self and the world in general.
-          </p>
-          <p>Brüner Dynamics is on course to change the world:</p>
-          <ul>
-            <li>
-              98% of Americans have never hung out with Jimmy. That’s about to
-              change. With satellite technology, you can hang with him all day,
-              every day.
-            </li>
-            <li>
-              You’ve probably seen our ambiguous guerilla marketing stickers
-              plasterd at various locations from laptops to street lamps.
-            </li>
-          </ul>
-        </div>
-      </Columns>
-    </Section>
-    <Section color="grey">
-      <h2 className="text-black">Equipment</h2>
-      <p className="content-xs center-block-lg text-lg-center">
-        When you sign up for Brüner Dynamics, we make it easy to get connected.
-        We’ll send a professional technician named Ralph to install your new
-        dish in an optimal location and set up your wifi router inside your
-        home.
-      </p>
-      <Columns>
-        <Card>
-          <CardHeader>
-            <h3>Brüner Satellite Dish</h3>
-          </CardHeader>
-          <CardContent>
+    <div id="about" className="anchor-section">
+      <Section>
+        <Columns>
+          <Image imgName="satellite" className="side-by-side" />
+          <div>
+            <h2 className="text-black">What is a Brüner?</h2>
             <p>
-              To access Brüner you’ll need a Brüner Satellite Dish. Jimmy’s
-              cousin Ralph will test for the best installation location and
-              install the dish on your abode. He’ll probably stay for dinner.
+              You might as well ask what salt tastes like or how water feels.
+              Until you’ve interacted with a Brüner first hand, you can only
+              imagine how great you’ll feel. A warm handshake, a compliment, a
+              rubix cube coaching session, or just a chat about your weekend
+              will leave you feeling better about your self and the world in
+              general.
             </p>
-          </CardContent>
-        </Card>
-        <Card>
-          <CardHeader>
-            <h3>Brüner Wi-Fi Modem</h3>
-          </CardHeader>
-          <CardContent>
-            <p>
-              The Brüner WiFi Modem gives you wireless internet throughout your
-              home. It also includes a Voice service adapter so we can listen
-              and see if anything cool is happening at your place.
-            </p>
-          </CardContent>
-        </Card>
-      </Columns>
-    </Section>
+            <p>Brüner Dynamics is on course to change the world:</p>
+            <ul>
+              <li>
+                98% of Americans have never hung out with Jimmy. That’s about to
+                change. With satellite technology, you can hang with him all
+                day, every day.
+              </li>
+              <li>
+                You’ve probably seen our ambiguous guerilla marketing stickers
+                plasterd at various locations from laptops to street lamps.
+              </li>
+            </ul>
+          </div>
+        </Columns>
+      </Section>
+    </div>
+    <div id="equipment" className="anchor-section">
+      <Section color="grey">
+        <h2 className="text-black">Equipment</h2>
+        <p className="content-xs center-block-lg text-lg-center">
+          When you sign up for Brüner Dynamics, we make it easy to get
+          connected. We’ll send a professional technician named Ralph to install
+          your new dish in an optimal location and set up your wifi router
+          inside your home.
+        </p>
+        <Columns>
+          <Card>
+            <CardHeader>
+              <h3>Brüner Satellite Dish</h3>
+            </CardHeader>
+            <CardContent>
+              <p>
+                To access Brüner you’ll need a Brüner Satellite Dish. Jimmy’s
+                cousin Ralph will test for the best installation location and
+                install the dish on your abode. He’ll probably stay for dinner.
+              </p>
+            </CardContent>
+          </Card>
+          <Card>
+            <CardHeader>
+              <h3>Brüner Wi-Fi Modem</h3>
+            </CardHeader>
+            <CardContent>
+              <p>
+                The Brüner WiFi Modem gives you wireless internet throughout
+                your home. It also includes a Voice service adapter so we can
+                listen and see if anything cool is happening at your place.
+              </p>
+            </CardContent>
+          </Card>
+        </Columns>
+      </Section>
+    </div>
     <Section>
       <h2 className="text-black text-center">Brüner Dynamics FAQs</h2>
       <Accordion>
