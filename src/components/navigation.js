@@ -35,6 +35,10 @@ export class Navigation extends Component {
     window.addEventListener("resize", () => this.setNavState())
   }
 
+  closeMobile() {
+    this.setState({ mobileNavOpen: false })
+  }
+
   toggleMobile() {
     this.setState((prevState) => ({
       mobileNavOpen: !prevState.mobileNavOpen,
@@ -54,24 +58,24 @@ export class Navigation extends Component {
             </Link>
             <ul className="nav-item-container d-none-md-down">
               <li className="nav-item">
-                <Link className="nav-link" to="/">
+                <a className="nav-link" href="#plans">
                   Plans
-                </Link>
+                </a>
               </li>
               <li className="nav-item">
-                <Link className="nav-link" to="/">
+                <a className="nav-link" href="#speeds">
                   Speeds
-                </Link>
+                </a>
               </li>
               <li className="nav-item">
-                <Link className="nav-link" to="/">
+                <a className="nav-link" href="#about">
                   About Brüner Dynamics
-                </Link>
+                </a>
               </li>
               <li className="nav-item">
-                <Link className="nav-link" to="/">
+                <a className="nav-link" href="#equipment">
                   Equipment
-                </Link>
+                </a>
               </li>
             </ul>
           </NavLinks>
@@ -88,10 +92,18 @@ export class Navigation extends Component {
           </div>
         </NavContainer>
         <div className={`myLinks ${this.state.mobileNavOpen ? "" : "hidden"}`}>
-          <p>Plans</p>
-          <p>Speeds</p>
-          <p>About Brüner Dynamics</p>
-          <p>Equipment</p>
+          <a href="#plans" onClick={this.closeMobile.bind(this)}>
+            Plans
+          </a>
+          <a href="#speeds" onClick={this.closeMobile.bind(this)}>
+            Speeds
+          </a>
+          <a href="#about" onClick={this.closeMobile.bind(this)}>
+            About Brüner Dynamics
+          </a>
+          <a href="#equipment" onClick={this.closeMobile.bind(this)}>
+            Equipment
+          </a>
         </div>
       </NavBar>
     )
@@ -151,7 +163,7 @@ const NavBar = styled.section`
     width: 100%;
     background-color: white;
 
-    p {
+    a {
       color: ${Colors.blue};
       text-decoration: none;
       margin-left: 15px;
